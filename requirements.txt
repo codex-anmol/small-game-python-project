@@ -1,0 +1,2 @@
+# No external dependencies required for the CLI game.
+# The web version uses standard HTML/CSS/JS.
